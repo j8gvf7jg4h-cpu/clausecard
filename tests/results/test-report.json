@@ -1,0 +1,2458 @@
+{
+ "run_at": "2026-12-30 13:54 UTC",
+ "total": 193,
+ "passed": 193,
+ "failed": 0,
+ "groups": {
+  "unit": {
+   "pass": 105,
+   "fail": 0
+  },
+  "benchmark": {
+   "pass": 8,
+   "fail": 0
+  },
+  "ablation": {
+   "pass": 2,
+   "fail": 0
+  },
+  "e2e": {
+   "pass": 61,
+   "fail": 0
+  },
+  "colour contrast": {
+   "pass": 3,
+   "fail": 0
+  },
+  "offline": {
+   "pass": 6,
+   "fail": 0
+  },
+  "accessibility (axe-core)": {
+   "pass": 5,
+   "fail": 0
+  },
+  "privacy": {
+   "pass": 3,
+   "fail": 0
+  }
+ },
+ "checks": [
+  {
+   "group": "unit",
+   "name": "syllables: appointment = 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "syllables: contract = 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "syllables: fee = 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "syllables: approximately = 5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "readability counts 2 sentences",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "readability returns a FK grade >= 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "splitSentences: dates and amounts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "splitSentences: decimal 3.2 is not a boundary",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "splitSentences: e.g. is not a boundary",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "splitSentences: semicolon splits",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "safe splitter keeps a leading \"If\" condition with its main clause",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "aggressive splitter breaks the same sentence (ablation only)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "orphan-fragment detector finds the broken conditional",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "safe splitter leaves the \"To end this contract, call ...\" clause whole",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "safe splitter turns \", which means\" into \"This means\"",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "safe splitter splits on \"but\"",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon: prior to -> before",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon: early termination fee -> early exit fee",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon: We shall provide -> we will give you",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon: no later than -> by (negation-safe, counted)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon: In accordance with clause 9.1, -> Under clause 9.1,",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon: clause 4.3 reference becomes \"(clause 4.3)\"",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon: jargon count > 0 for legalese",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "glossary finds VAT and tariff sheet",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "lexicon has at least 150 rules",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "every lexicon rule has a find pattern and a replacement",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "facts: money found",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "facts: date found",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "facts: duration found",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "facts: percent found",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "fact lock catches a changed amount",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "fact lock catches a dropped negation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "fact lock accepts a negation-safe rule (negConsumed = 1)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "fact lock rejects the same change when not declared negation-safe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "fact lock passes when the sentence is unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: all facts kept (missing 0, extra 0)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: every negation kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: no sentence fell back to verbatim",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: reading grade went down",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: reading ease went up",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: no more long sentences than before",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: plain sentences are capped and punctuated",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: no double spaces in plain text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: deterministic (same input, same output twice)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: has word help",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: all facts kept (missing 0, extra 0)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: every negation kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: no sentence fell back to verbatim",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: reading grade went down",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: reading ease went up",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: no more long sentences than before",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: plain sentences are capped and punctuated",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: no double spaces in plain text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: deterministic (same input, same output twice)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: has word help",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: all facts kept (missing 0, extra 0)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: every negation kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: no sentence fell back to verbatim",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: reading grade went down",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: reading ease went up",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: no more long sentences than before",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: plain sentences are capped and punctuated",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: no double spaces in plain text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: deterministic (same input, same output twice)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: has word help",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: doc type is bill",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: price-change sentence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: \"you must tell us before 1 March 2027\"",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: \"Payment is due by 20 February 2027.\"",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: late fee sentence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: end-contract sentence keeps clause 4.3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: checklist has 4 steps",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: first step is the payment due 20 February 2027",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: second step is the 1 March 2027 deadline",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: draft rejects the price change",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: draft cites the amounts, date and clause",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: draft leaves the name to the customer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: draft is labelled \"never sent automatically\"",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "bill: key facts include dates and amounts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: doc type is contract",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: 2.1 plain sentence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: 4.4 stays ONE sentence (condition not split off)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: 8.4 plain sentence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: 9.1 plain sentence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: 9.2 split into two sentences",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: checklist cites clauses 4.4, 6.1, 8.3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "contract: draft is a notice to end the contract",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: doc type is manual",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: \"wet place\" sentence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: late return sentence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: \"we will give you a prepaid return bag\"",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: checklist has a \"Do not\" warning",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: checklist has the return step with 14 days",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "manual: draft is the router return message",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "injected fault (money removed): every line that had an amount falls back",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "injected fault (money removed): what is shown is the untouched original",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "injected fault (money removed): lines without an amount still go through",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "injected fault (negations removed): lines with a negation fall back",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "empty input does not throw and returns no blocks",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "script tags are just text to the engine",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "custom text: contact action with a due date",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "multi-sentence paragraph: each action sentence becomes its own step",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "hard word left in an output sentence is flagged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "hard word: the sentence is not falsely claimed as plain (\"indemnify\" stays)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "unit",
+   "name": "a 40-document paste (707 blocks) finishes in under 2 seconds",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "corpus: 0 facts lost or added at shipped settings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "corpus: 0 sentence fell back to verbatim at shipped settings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "corpus: 0 orphan fragments at shipped settings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "corpus: mean FK grade dropped",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "corpus: mean reading ease rose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "corpus: mean words per sentence fell",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "corpus: at least 80% of plain sentences are 20 words or fewer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "benchmark",
+   "name": "ablation: shipped engine has 0 guard failures across corpus",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ablation",
+   "name": "ablation: aggressive splitter creates orphan fragments that the shipped output does not have",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ablation",
+   "name": "fact lock catches 100% of injected money-drop faults on lines that had an amount",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "page title mentions ClauseCard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "exactly one h1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 1 loads on first view",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 1 renders plain cards",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 1 shows the meaning check number",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 1 shows 4 next steps",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 1 shows a ready-to-send draft",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "draft text contains the amount and the clause",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "draft is editable (not readonly)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "glossary details present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "all buttons have an accessible name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "heading levels never jump by more than one",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "clicking sample 2 shows contract title",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 2 button is pressed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "status announces the result",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 2 card Clause 4.4 exists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 2 checklist has 4 steps",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 2 draft is the end-contract letter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "clicking sample 3 shows router notice",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 3 checklist has 6 steps",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "sample 3 draft is the router return letter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "pasted text becomes a result",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "pasted text is rewritten",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "pasted text checklist has 2 steps",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "empty input shows a polite message and keeps the last result",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "pasted HTML is shown as text, never executed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "no <script> element was injected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "text size button enlarges text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "text size output shows the percentage",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "text size reaches 200% (at least double)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "larger button is disabled at the maximum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "text size returns to 100%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "high contrast mode switches to black background",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "high contrast toggle reports pressed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "colour contrast",
+   "name": "0 failures — high contrast mode (31 elements)",
+   "pass": true,
+   "detail": "nothing measured"
+  },
+  {
+   "group": "e2e",
+   "name": "high contrast can be switched off",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "extra spacing changes letter spacing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "step mode shows the controls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "step mode shows exactly one card at a time",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "step mode says Card 1 of N",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "Previous is disabled on the first card",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "Next moves to card 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "ArrowRight moves on in step mode",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "ArrowLeft moves back",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "step mode stops at the last card",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "turning step mode off shows all cards again",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "ticked step is remembered after reload (this device only)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "unticking is remembered too",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "Copy message confirms in its status line",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "clipboard holds the message text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "Read aloud sends the key facts to the speech engine",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "Read aloud button reports pressed while reading",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "Read aloud can be stopped",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "print view hides the sidebar and buttons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "first Tab stop is the skip link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "keyboard Enter activates a sample button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "keyboard Enter activates the text size button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "320 px wide: no sideways scrolling",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "320 px wide at 200% text + high contrast: still no sideways scrolling",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "served app made no request outside its own origin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "offline",
+   "name": "file:// open works with no server",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "offline",
+   "name": "file:// sample switch works and requests stay on file://",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "offline",
+   "name": "file:// page has no script errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "offline",
+   "name": "service worker becomes active",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "offline",
+   "name": "reload with the network offline still works (service worker cache)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "offline",
+   "name": "offline: switching sample still works",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "accessibility (axe-core)",
+   "name": "0 violations — sample 1 (bill) — default",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "colour contrast",
+   "name": "0 failures — default light mode (31 elements)",
+   "pass": true,
+   "detail": "nothing measured"
+  },
+  {
+   "group": "accessibility (axe-core)",
+   "name": "0 violations — sample 2 (contract)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "accessibility (axe-core)",
+   "name": "0 violations — sample 3 (router notice)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "accessibility (axe-core)",
+   "name": "0 violations — step-by-step + high contrast + 200% text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "colour contrast",
+   "name": "0 failures — high contrast + 200% text (31 elements)",
+   "pass": true,
+   "detail": "nothing measured"
+  },
+  {
+   "group": "accessibility (axe-core)",
+   "name": "0 violations — mobile 360 px — default",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "privacy",
+   "name": "no http(s) URLs in the shipped app files (only the SVG namespace)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "privacy",
+   "name": "no fetch / XHR / beacons / analytics in app code",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "privacy",
+   "name": "no cookie or account code",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "no uncaught page errors during the whole run",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "e2e",
+   "name": "no console errors during the whole run",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "benchmark": {
+  "docs": [
+   {
+    "name": "sample_bill",
+    "words": 113,
+    "ms": 0.6,
+    "fkBefore": 6.1,
+    "fkAfter": 3.8,
+    "easeBefore": 80.4,
+    "easeAfter": 93.4,
+    "wpsBefore": 16.1,
+    "wpsAfter": 14.3,
+    "sentencesBefore": 7,
+    "sentencesAfter": 7,
+    "longBefore": 1,
+    "longAfter": 0,
+    "shareShort": 100,
+    "factsTotal": 29,
+    "factsKept": 29,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 7,
+    "changes": 15,
+    "splits": 0,
+    "jargonBefore": 1,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "sample_contract",
+    "words": 213,
+    "ms": 1,
+    "fkBefore": 8.5,
+    "fkAfter": 5.7,
+    "easeBefore": 63.1,
+    "easeAfter": 79.9,
+    "wpsBefore": 16.4,
+    "wpsAfter": 14.4,
+    "sentencesBefore": 13,
+    "sentencesAfter": 14,
+    "longBefore": 2,
+    "longAfter": 1,
+    "shareShort": 92.9,
+    "factsTotal": 33,
+    "factsKept": 33,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 11,
+    "changes": 31,
+    "splits": 0,
+    "jargonBefore": 4,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "sample_manual",
+    "words": 138,
+    "ms": 0.7,
+    "fkBefore": 6.9,
+    "fkAfter": 6.5,
+    "easeBefore": 70.2,
+    "easeAfter": 73.4,
+    "wpsBefore": 13.8,
+    "wpsAfter": 13.9,
+    "sentencesBefore": 10,
+    "sentencesAfter": 10,
+    "longBefore": 0,
+    "longAfter": 0,
+    "shareShort": 100,
+    "factsTotal": 9,
+    "factsKept": 9,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 10,
+    "changes": 8,
+    "splits": 0,
+    "jargonBefore": 0,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "01_tariff_sheet",
+    "words": 105,
+    "ms": 0.5,
+    "fkBefore": 8.8,
+    "fkAfter": 6.8,
+    "easeBefore": 63.4,
+    "easeAfter": 73.4,
+    "wpsBefore": 17.5,
+    "wpsAfter": 15.2,
+    "sentencesBefore": 6,
+    "sentencesAfter": 7,
+    "longBefore": 2,
+    "longAfter": 2,
+    "shareShort": 71.4,
+    "factsTotal": 19,
+    "factsKept": 19,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 5,
+    "changes": 17,
+    "splits": 0,
+    "jargonBefore": 2,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "02_roaming_notice",
+    "words": 124,
+    "ms": 0.6,
+    "fkBefore": 6.1,
+    "fkAfter": 4.2,
+    "easeBefore": 83.1,
+    "easeAfter": 91.5,
+    "wpsBefore": 17.7,
+    "wpsAfter": 14.8,
+    "sentencesBefore": 7,
+    "sentencesAfter": 9,
+    "longBefore": 2,
+    "longAfter": 1,
+    "shareShort": 88.9,
+    "factsTotal": 18,
+    "factsKept": 18,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 8,
+    "changes": 14,
+    "splits": 1,
+    "jargonBefore": 0,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "03_bundle_upgrade_offer",
+    "words": 127,
+    "ms": 0.6,
+    "fkBefore": 6.7,
+    "fkAfter": 5.6,
+    "easeBefore": 79.2,
+    "easeAfter": 87.2,
+    "wpsBefore": 18.1,
+    "wpsAfter": 18,
+    "sentencesBefore": 7,
+    "sentencesAfter": 7,
+    "longBefore": 2,
+    "longAfter": 2,
+    "shareShort": 71.4,
+    "factsTotal": 16,
+    "factsKept": 16,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 7,
+    "changes": 10,
+    "splits": 0,
+    "jargonBefore": 1,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "04_broadband_installation",
+    "words": 111,
+    "ms": 0.5,
+    "fkBefore": 7.6,
+    "fkAfter": 6.9,
+    "easeBefore": 65.5,
+    "easeAfter": 69.6,
+    "wpsBefore": 13.9,
+    "wpsAfter": 13.6,
+    "sentencesBefore": 8,
+    "sentencesAfter": 8,
+    "longBefore": 1,
+    "longAfter": 1,
+    "shareShort": 87.5,
+    "factsTotal": 18,
+    "factsKept": 18,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 8,
+    "changes": 5,
+    "splits": 0,
+    "jargonBefore": 0,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "05_complaint_response",
+    "words": 94,
+    "ms": 0.4,
+    "fkBefore": 9.2,
+    "fkAfter": 8.6,
+    "easeBefore": 56.8,
+    "easeAfter": 62.2,
+    "wpsBefore": 15.7,
+    "wpsAfter": 16.2,
+    "sentencesBefore": 6,
+    "sentencesAfter": 7,
+    "longBefore": 1,
+    "longAfter": 1,
+    "shareShort": 85.7,
+    "factsTotal": 9,
+    "factsKept": 9,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 7,
+    "changes": 6,
+    "splits": 0,
+    "jargonBefore": 0,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   },
+   {
+    "name": "06_settop_guide",
+    "words": 97,
+    "ms": 0.4,
+    "fkBefore": 6.8,
+    "fkAfter": 6.8,
+    "easeBefore": 68.1,
+    "easeAfter": 68.1,
+    "wpsBefore": 12.1,
+    "wpsAfter": 12.1,
+    "sentencesBefore": 8,
+    "sentencesAfter": 8,
+    "longBefore": 0,
+    "longAfter": 0,
+    "shareShort": 100,
+    "factsTotal": 8,
+    "factsKept": 8,
+    "missing": 0,
+    "extra": 0,
+    "verbatim": 0,
+    "blocks": 8,
+    "changes": 0,
+    "splits": 0,
+    "jargonBefore": 0,
+    "jargonAfter": 0,
+    "hardWords": [],
+    "orphans": 0
+   }
+  ],
+  "summary": {
+   "docs": 9,
+   "words": 1122,
+   "fkBefore": 7.4,
+   "fkAfter": 6.1,
+   "easeBefore": 70,
+   "easeAfter": 77.6,
+   "wpsBefore": 15.7,
+   "wpsAfter": 14.7,
+   "factsTotal": 159,
+   "factsKept": 159,
+   "missing": 0,
+   "extra": 0,
+   "verbatim": 0,
+   "blocks": 71,
+   "changes": 106,
+   "splits": 1,
+   "sentencesAfter": 77,
+   "longAfter": 8,
+   "orphans": 0,
+   "meanMs": 0.59,
+   "maxMs": 1,
+   "shareShort": 89.6,
+   "hash": "e90f4693"
+  }
+ },
+ "ablation": {
+  "stages": {
+   "original": {
+    "fk": 7.4,
+    "ease": 70,
+    "wps": 15.7
+   },
+   "lexicon": {
+    "fk": 6.2,
+    "ease": 77.4,
+    "wps": 15
+   },
+   "shipped": {
+    "fk": 6.1,
+    "ease": 77.6,
+    "wps": 14.7
+   },
+   "aggressive": {
+    "fk": 5.5,
+    "ease": 79.2,
+    "wps": 13.1
+   }
+  },
+  "guardOff": {
+   "failingBlocks": 0,
+   "orphanFragments": 7,
+   "blocks": 71,
+   "docs": 9
+  },
+  "injected": {
+   "blocks": 71,
+   "eligible": 13,
+   "caught": 13
+  },
+  "shippedFailingBlocks": 0
+ },
+ "axe": {
+  "sample 1 (bill) — default": [],
+  "sample 2 (contract)": [],
+  "sample 3 (router notice)": [],
+  "step-by-step + high contrast + 200% text": [],
+  "mobile 360 px — default": []
+ },
+ "contrast": [
+  {
+   "sel": ".brand-name",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 25.6,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".brand-tag",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 15.2,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".pill",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 13.6,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".panel-title",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 17.3,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".panel-note",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.7,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".hint",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 13.8,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".field-label",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 15.2,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".sample-kicker",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 12.5,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".sample-title",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 15.7,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".sample-btn[aria-pressed=\"true\"]",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 17,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".btn.primary",
+   "fg": "rgb(0, 0, 0)",
+   "bg": "rgb(255,225,77)",
+   "size": 16.8,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".eyebrow",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 13.1,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".result-title",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 28,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".lede",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 16,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".meaning-big",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 25.6,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".meaning-sub",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 15.2,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".clean-list li",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.7,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".metrics th",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 13.1,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".metrics td",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.7,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".chip",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.1,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".cc-label",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 12.8,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".cc-plain",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 17.9,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": "details summary",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.4,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".act-text",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 16.6,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".draft-note",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.7,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".cites",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 13.8,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".never-send",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.7,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".draft-body",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 15.2,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".site-footer",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 14.1,
+   "ratio": 19.26,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".status",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 17,
+   "ratio": 16.13,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".step-pos",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 15.2,
+   "ratio": 21,
+   "req": 4.5,
+   "pass": true,
+   "screen": "high contrast mode"
+  },
+  {
+   "sel": ".brand-name",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(244,241,232)",
+   "size": 25.6,
+   "ratio": 13.86,
+   "req": 3,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".brand-tag",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(244,241,232)",
+   "size": 15.2,
+   "ratio": 6.66,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".pill",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(226,240,234)",
+   "size": 13.6,
+   "ratio": 10.34,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".panel-title",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(255,255,255)",
+   "size": 17.3,
+   "ratio": 15.65,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".panel-note",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(255,255,255)",
+   "size": 14.7,
+   "ratio": 7.53,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".hint",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(255,255,255)",
+   "size": 13.8,
+   "ratio": 7.53,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".field-label",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(255,255,255)",
+   "size": 15.2,
+   "ratio": 15.65,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".sample-kicker",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(226,240,234)",
+   "size": 12.5,
+   "ratio": 6.41,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".sample-title",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(226,240,234)",
+   "size": 15.7,
+   "ratio": 10.34,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".sample-btn[aria-pressed=\"true\"]",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(226,240,234)",
+   "size": 17,
+   "ratio": 10.34,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".btn.primary",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(11,93,78)",
+   "size": 16.8,
+   "ratio": 7.81,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".eyebrow",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(226,240,234)",
+   "size": 13.1,
+   "ratio": 10.34,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".result-title",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(244,241,232)",
+   "size": 28,
+   "ratio": 13.86,
+   "req": 3,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".lede",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(244,241,232)",
+   "size": 16,
+   "ratio": 6.66,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".meaning-big",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(255,255,255)",
+   "size": 25.6,
+   "ratio": 12.14,
+   "req": 3,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".meaning-sub",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(255,255,255)",
+   "size": 15.2,
+   "ratio": 15.65,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".clean-list li",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(255,255,255)",
+   "size": 14.7,
+   "ratio": 15.65,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".metrics th",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(255,255,255)",
+   "size": 13.1,
+   "ratio": 7.53,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".metrics td",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(255,255,255)",
+   "size": 14.7,
+   "ratio": 15.65,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".chip",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(226,240,234)",
+   "size": 14.1,
+   "ratio": 10.34,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".cc-label",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(255,255,255)",
+   "size": 12.8,
+   "ratio": 7.53,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".cc-plain",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(255,255,255)",
+   "size": 17.9,
+   "ratio": 15.65,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": "details summary",
+   "fg": "rgb(11, 74, 111)",
+   "bg": "rgb(255,255,255)",
+   "size": 14.4,
+   "ratio": 9.45,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".act-text",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(255,255,255)",
+   "size": 16.6,
+   "ratio": 15.65,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".draft-note",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(255,255,255)",
+   "size": 14.7,
+   "ratio": 7.53,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".cites",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(255,255,255)",
+   "size": 13.8,
+   "ratio": 7.53,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".never-send",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(226,240,234)",
+   "size": 14.7,
+   "ratio": 10.34,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".draft-body",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(244,241,232)",
+   "size": 15.2,
+   "ratio": 13.86,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".site-footer",
+   "fg": "rgb(74, 85, 104)",
+   "bg": "rgb(244,241,232)",
+   "size": 14.1,
+   "ratio": 6.66,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".status",
+   "fg": "rgb(11, 61, 51)",
+   "bg": "rgb(244,241,232)",
+   "size": 17,
+   "ratio": 10.75,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".step-pos",
+   "fg": "rgb(27, 36, 48)",
+   "bg": "rgb(244,241,232)",
+   "size": 15.2,
+   "ratio": 13.86,
+   "req": 4.5,
+   "pass": true,
+   "screen": "default light mode"
+  },
+  {
+   "sel": ".brand-name",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 51.2,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".brand-tag",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 30.4,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".pill",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 27.2,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".panel-title",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 34.6,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".panel-note",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 29.4,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".hint",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 27.5,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".field-label",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 30.4,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".sample-kicker",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 25,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".sample-title",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 31.4,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".sample-btn[aria-pressed=\"true\"]",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 34,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".btn.primary",
+   "fg": "rgb(0, 0, 0)",
+   "bg": "rgb(255,225,77)",
+   "size": 33.6,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".eyebrow",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 26.2,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".result-title",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 56,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".lede",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 32,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".meaning-big",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 51.2,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".meaning-sub",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 30.4,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".clean-list li",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 29.4,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".metrics th",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 26.2,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".metrics td",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 29.4,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".chip",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 28.2,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".cc-label",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 25.6,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".cc-plain",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 41.6,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": "details summary",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 28.8,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".act-text",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 33.3,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".draft-note",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 29.4,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".cites",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 27.5,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".never-send",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 29.4,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".draft-body",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 30.4,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".site-footer",
+   "fg": "rgb(245, 245, 245)",
+   "bg": "rgb(0,0,0)",
+   "size": 28.2,
+   "ratio": 19.26,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".status",
+   "fg": "rgb(255, 225, 77)",
+   "bg": "rgb(0,0,0)",
+   "size": 34,
+   "ratio": 16.13,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  },
+  {
+   "sel": ".step-pos",
+   "fg": "rgb(255, 255, 255)",
+   "bg": "rgb(0,0,0)",
+   "size": 30.4,
+   "ratio": 21,
+   "req": 3,
+   "pass": true,
+   "screen": "high contrast + 200% text"
+  }
+ ],
+ "console_errors": [],
+ "page_errors": []
+}

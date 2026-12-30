@@ -1,0 +1,16 @@
+{
+  "name": "ClauseCard — plain talk for telecom bills, contracts and notices",
+  "short_name": "ClauseCard",
+  "description": "Turns telecom bills, contract terms and equipment notices into plain words, checks every fact against the original, and prepares your next step. Works offline, with no account.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F1E8",
+  "theme_color": "#0B5D4E",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

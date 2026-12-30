@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ClauseCard is a 100% offline plain-language reader for accessibility and low-literacy users: it turns telecom bills, contract terms and equipment notices into plain cards, checks every fact against the original, and prepares your next step. Zero cloud, zero sign-up. 193/193 checks, 0 axe-core violations, 159/159 FACT LOCK facts kept, Flesch-Kincaid grade 7.4 to 6.1.">
+  <meta name="theme-color" content="#0B5D4E">
+  <title>ClauseCard — plain talk for telecom bills, contracts and notices</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the plain version</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <img class="brand-mark" src="icon.svg" width="44" height="44" alt="">
+      <div class="brand-text">
+        <h1 class="brand-name">ClauseCard</h1>
+        <p class="brand-tag">100% offline plain-language reader for accessibility and low-literacy users — zero cloud, zero sign-up.</p>
+      </div>
+    </div>
+    <ul class="pill-row" aria-label="How ClauseCard treats your text">
+      <li class="pill">Works offline</li>
+      <li class="pill">No account</li>
+      <li class="pill">Nothing leaves this device</li>
+    </ul>
+  </header>
+
+  <section class="intro" aria-label="Who ClauseCard is for and what was measured">
+    <p class="intro-lede">ClauseCard turns telecom bills, contract terms and equipment notices into plain English cards for people who find them hard to read: older customers, people with low literacy, dyslexia, ADHD or cognitive disabilities, people learning English, and blind or low-vision readers. Every number, amount, date, time limit and negative word is checked against the original. Measured on this shipped build: <strong>193/193 checks · 0 axe-core violations · 159/159 FACT LOCK facts kept · Flesch–Kincaid grade 7.4 → 6.1</strong>.</p>
+  </section>
+
+  <div class="app">
+    <aside class="sidebar" aria-label="Document and reading options">
+      <section class="panel" aria-labelledby="input-h">
+        <h2 id="input-h" class="panel-title"><span class="step-num" aria-hidden="true">1</span> Choose a notice, or paste your own</h2>
+        <p class="panel-note">These three samples are made up for this demo. “Brightline Mobile”, its prices and its account numbers are not real.</p>
+
+        <div class="sample-list" role="group" aria-label="Sample documents">
+          <button type="button" class="btn sample-btn" data-sample="bill" aria-pressed="true">
+            <span class="sample-kicker">Sample 1 · Bill</span>
+            <span class="sample-title">Telecom bill + price-change notice</span>
+          </button>
+          <button type="button" class="btn sample-btn" data-sample="contract" aria-pressed="false">
+            <span class="sample-kicker">Sample 2 · Contract</span>
+            <span class="sample-title">Fixed-term contract terms (excerpt)</span>
+          </button>
+          <button type="button" class="btn sample-btn" data-sample="manual" aria-pressed="false">
+            <span class="sample-kicker">Sample 3 · Equipment</span>
+            <span class="sample-title">Home router quick start + return notice</span>
+          </button>
+        </div>
+
+        <label class="field-label" for="doc-text">Or paste any bill, contract or notice (English)</label>
+        <textarea id="doc-text" class="doc-text" rows="10" spellcheck="false" aria-describedby="doc-hint"></textarea>
+        <p id="doc-hint" class="hint">The text stays in this browser tab. ClauseCard has no server and makes no network requests.</p>
+        <button type="button" id="btn-plain" class="btn primary big">Make it plain</button>
+      </section>
+
+      <section class="panel" aria-labelledby="view-h">
+        <h2 id="view-h" class="panel-title"><span class="step-num" aria-hidden="true">2</span> Make it easier to read</h2>
+
+        <div class="size-row" role="group" aria-label="Text size">
+          <button type="button" id="text-smaller" class="btn icon-btn" aria-label="Smaller text">A−</button>
+          <output id="text-size-out" class="size-out" for="text-smaller text-larger" aria-live="polite">100%</output>
+          <button type="button" id="text-larger" class="btn icon-btn" aria-label="Larger text">A+</button>
+        </div>
+
+        <div class="toggle-row" role="group" aria-label="Reading options">
+          <button type="button" id="toggle-contrast" class="btn toggle-btn" aria-pressed="false">High contrast</button>
+          <button type="button" id="toggle-spacing" class="btn toggle-btn" aria-pressed="false">Extra spacing</button>
+          <button type="button" id="toggle-step" class="btn toggle-btn" aria-pressed="false">Step-by-step cards</button>
+        </div>
+
+        <div class="action-row">
+          <button type="button" id="btn-listen" class="btn" aria-pressed="false">Read the key facts aloud</button>
+          <button type="button" id="btn-print" class="btn">Print / save as PDF</button>
+        </div>
+        <p class="hint">Your display choices are saved on this device only.</p>
+      </section>
+    </aside>
+
+    <main id="main" class="main" tabindex="-1">
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <div id="results"></div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p><strong>What ClauseCard is not.</strong> It is not legal advice and it does not replace your bill or contract. It rewrites only the words it was taught to rewrite, checks every number and negative word, and shows the original one tap away. When it is not sure, it keeps the original sentence word for word and tells you.</p>
+    <p class="small">Original synthetic samples and rule set by Park Hae Yong. Built for the <em>Innovate for Inclusion 2</em> hackathon (Plain talk theme). Font: Atkinson Hyperlegible (Braille Institute, SIL OFL 1.1). No analytics, no cookies, no accounts.</p>
+  </footer>
+
+  <noscript>
+    <p class="noscript">ClauseCard needs JavaScript to rewrite your notice inside this browser. Nothing is sent to a server.</p>
+  </noscript>
+
+  <script src="js/readability.js"></script>
+  <script src="js/splitter.js"></script>
+  <script src="js/lexicon.js"></script>
+  <script src="js/factlock.js"></script>
+  <script src="js/messages.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/samples.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

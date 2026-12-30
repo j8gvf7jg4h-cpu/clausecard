@@ -1,0 +1,16 @@
+FERNWAVE TV — SET-TOP BOX SETUP GUIDE
+Model: FW-TV200
+
+STEP 1: CONNECT THE CABLES
+Connect the HDMI cable from the set-top box to your television.
+Connect the power supply to the socket marked DC 12V.
+Do not connect the set-top box to the internet using a telephone cable.
+
+STEP 2: PAIR THE REMOTE CONTROL
+Press and hold the pairing button for 5 seconds until the indicator flashes blue.
+Insert the batteries if the remote control does not respond.
+
+STEP 3: TURN ON CAPTIONS
+To turn on captions, press the CC button on the remote control.
+Captions remain on until you switch them off.
+If the picture does not appear within 60 seconds, disconnect the power supply and reconnect it after 30 seconds.
