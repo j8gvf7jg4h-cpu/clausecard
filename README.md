@@ -9,7 +9,7 @@ short structure and read-aloud.
 
 **Measured on the shipped build:** 193/193 checks · 0 axe-core violations · 159/159 FACT LOCK facts kept · Flesch–Kincaid grade 7.4 → 6.1.
 
-- **Live app:** https://clausecard-parkhaeyong.netlify.app/
+- **Live app:** https://clausecard-parkhaeyong.netlify.app/ · https://j8gvf7jg4h-cpu.github.io/clausecard/
 - **Source:** https://github.com/j8gvf7jg4h-cpu/clausecard
 
 Before anything is shown it checks that every number, amount, date, time limit, percentage and
